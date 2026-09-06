@@ -6,6 +6,35 @@
 <title>Nai — Home Bakery &amp; Coffee | Al Khawaneej, Dubai</title>
 <meta name="description" content="Nai — homemade cakes, cookies, and treats baked in a small home bakery in Al Khawaneej 2, Dubai." />
 
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='4' fill='%231A1A1A'/%3E%3Cpath d='M6 9h11v5a4 4 0 0 1-4 4H10a4 4 0 0 1-4-4V9z' fill='none' stroke='%23C9A15A' stroke-width='1.3'/%3E%3Cpath d='M17 10.5h1.3a2 2 0 0 1 0 4H17' fill='none' stroke='%23C9A15A' stroke-width='1.3'/%3E%3Cpath d='M9 6.5c0-1 .8-1 .8-2M12 6.5c0-1 .8-1 .8-2' stroke='%23C9A15A' stroke-width='1.1' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+
+<meta property="og:title" content="Nai — Home Bakery &amp; Coffee | Al Khawaneej, Dubai" />
+<meta property="og:description" content="Nai — homemade cakes, cookies, and treats baked in a small home bakery in Al Khawaneej 2, Dubai." />
+<meta property="og:type" content="restaurant.cafe" />
+<meta name="twitter:card" content="summary" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CafeOrCoffeeShop",
+  "name": "Nai",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Al Khawaneej 2 (Villa), Dubai, UAE"
+  },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "07:30", "closes": "22:30" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Monday", "opens": "06:30", "closes": "21:30" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Tuesday", "opens": "06:30", "closes": "21:30" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Wednesday", "opens": "06:30", "closes": "21:30" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Thursday", "opens": "06:30", "closes": "21:30" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "07:30", "closes": "22:30" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "07:30", "closes": "22:30" }
+  ],
+  "sameAs": "https://www.instagram.com/naibakery.ae"
+}
+</script>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
@@ -67,6 +96,10 @@
     <h1 class="reveal in-view reveal-delay-1 font-display text-6xl md:text-8xl text-cream mb-6">Nai</h1>
     <p class="reveal in-view reveal-delay-2 text-cream/80 text-xl md:text-2xl font-light mb-3">Home Bakery &amp; Coffee</p>
     <p class="reveal in-view reveal-delay-3 text-cream/50 text-sm">Fresh croissants &middot; Artisan coffee &middot; Warehouse warmth</p>
+    <div id="statusBadge" class="reveal in-view reveal-delay-3 inline-flex items-center gap-2 mt-5 px-4 py-1.5 rounded-full border border-gold/30 text-xs tracking-wide">
+      <span id="statusDot" class="w-2 h-2 rounded-full bg-gold"></span>
+      <span id="statusText" class="text-cream/70">Checking hours&hellip;</span>
+    </div>
   </div>
   <a href="#story" class="absolute bottom-10 z-10 text-gold scrollcue" aria-label="Scroll down">
     <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M12 4v16m0 0l-6-6m6 6l6-6"/></svg>
@@ -119,11 +152,18 @@
     <p class="text-cream/70 mb-2">Al Khawaneej 2 (Villa), Dubai, UAE</p>
     <p class="text-gold/80 text-sm mb-8">Mon&ndash;Thu 6:30 AM&ndash;9:30 PM &middot; Fri&ndash;Sun 7:30 AM&ndash;10:30 PM</p>
 
-    <a href="https://www.instagram.com/naibakery.ae" target="_blank" rel="noopener noreferrer"
+    <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+      <a href="https://www.google.com/maps/dir/?api=1&destination=Nai+Al+Khawaneej+2+(Villa)+Dubai+UAE" target="_blank" rel="noopener noreferrer"
+         class="inline-flex items-center gap-2 border border-gold/50 hover:border-gold text-cream font-medium px-8 py-4 rounded-full transition">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.5-7-11a7 7 0 0114 0c0 4.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+        Get Directions
+      </a>
+      <a href="https://www.instagram.com/naibakery.ae" target="_blank" rel="noopener noreferrer"
        class="inline-flex items-center gap-3 bg-gold hover:bg-gold-light text-ink font-medium px-8 py-4 rounded-full transition">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 3.25.15 4.77 1.69 4.92 4.92.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.15 3.23-1.66 4.77-4.92 4.92-1.27.06-1.64.07-4.85.07s-3.58-.01-4.85-.07c-3.26-.15-4.77-1.7-4.92-4.92-.06-1.27-.07-1.65-.07-4.85s.02-3.58.07-4.85c.15-3.23 1.66-4.77 4.92-4.92 1.27-.06 1.65-.07 4.85-.07zm0 5.27a4.57 4.57 0 100 9.14 4.57 4.57 0 000-9.14zm0 7.54a2.97 2.97 0 110-5.94 2.97 2.97 0 010 5.94zm5.83-7.72a1.07 1.07 0 11-2.14 0 1.07 1.07 0 012.14 0z"/></svg>
       Follow @naibakery.ae
     </a>
+    </div>
   </div>
 </section>
 
@@ -139,6 +179,41 @@
     });
   }, { threshold: 0.15 });
   els.forEach(function(el){ io.observe(el); });
+
+
+  // Live open/closed status, computed from real posted hours
+  (function() {
+    var hours = {
+      0: [450, 1350],
+      1: [390, 1290],
+      2: [390, 1290],
+      3: [390, 1290],
+      4: [390, 1290],
+      5: [450, 1350],
+      6: [450, 1350]
+    };
+    try {
+      var now = new Date(new Date().toLocaleString('en-US', { timeZone: 'Asia/Dubai' }));
+      var day = now.getDay();
+      var mins = now.getHours() * 60 + now.getMinutes();
+      var todays = hours[day];
+      var isOpen = todays && mins >= todays[0] && mins < todays[1];
+      var dot = document.getElementById('statusDot');
+      var text = document.getElementById('statusText');
+      if (dot && text) {
+        if (isOpen) {
+          dot.className = 'w-2 h-2 rounded-full bg-green-400';
+          text.textContent = 'Open now';
+        } else {
+          dot.className = 'w-2 h-2 rounded-full bg-red-400';
+          text.textContent = 'Closed now';
+        }
+      }
+    } catch (e) {
+      var text2 = document.getElementById('statusText');
+      if (text2) text2.textContent = 'See hours below';
+    }
+  })();
 </script>
 
 </body>
